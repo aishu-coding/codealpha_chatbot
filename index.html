@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerGuide | Your Career Companion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <header class="header">
+            <h1>CareerGuide</h1>
+            <p>Your career journey starts here.</p>
+        </header>
+
+        <section class="welcome">
+            <h2>Welcome to CareerGuide!</h2>
+            <p>
+                Not sure which career path to choose?
+                Ask me about careers, skills, courses,
+                higher studies and job opportunities.
+            </p>
+        </section>
+
+        <section class="suggestions">
+            <h3>Explore some questions</h3>
+
+            <div class="suggestion-buttons">
+                <button onclick="askQuestion('What career options are available after computer science?')">
+                    Career options after CS
+                </button>
+
+                <button onclick="askQuestion('How do I choose the right career?')">
+                    Choosing a career
+                </button>
+
+                <button onclick="askQuestion('What skills are important for the future?')">
+                    Future skills
+                </button>
+
+                <button onclick="askQuestion('What are the best technology careers?')">
+                    Technology careers
+                </button>
+            </div>
+        </section>
+
+        <main id="chat-box">
+            <div class="bot-message">
+                Hello! I'm your CareerGuide assistant.
+                How can I help you explore your future today?
+            </div>
+        </main>
+
+        <div class="input-area">
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Ask me anything about careers..."
+                autocomplete="off"
+            >
+
+            <button id="send-button">Send</button>
+        </div>
+
+        <footer>
+            CareerGuide | Discover. Learn. Grow.
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
